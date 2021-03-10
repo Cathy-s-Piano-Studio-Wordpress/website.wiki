@@ -8,6 +8,8 @@ About Me
 Products
 Gallery & Events 
 
+***
+
 
 **Homepage **
 Who am I? 
@@ -18,7 +20,6 @@ Mijn naam is Cathy Kotoun en ik ben pianodocent. Onder andere... Waarom dan een 
 
 **Final Prototype Version:**
 Title: WHO AM I?
-
 Text: Hi! My name is Cathy Kotoun and I am a piano teacher. I have been providing piano lessons to students of all ages for more than .. years now. But not only that, I also (conductor, innovator, …..). You may ask: then why a photo of myself in a kitchen, with a cookbook? The answer is simple: My piano lessons are different! Whether you are a beginner or an experienced piano artist, my lessons combine a variety of important things that usually stand on their own in a traditional piano lesson and therefore miss their impact. I call it a perfect combination of several worlds. That's what you can expect from me. Curious to know more about me? Visit the About Me page (LINK) for my 5 golden rules for learning piano. 
 
 Title: REVIEWS
@@ -29,7 +30,10 @@ Text:
 
 Title: Events
 Curious to know more about the events I organize? Visit the Gallery & Events page (LINK) to get a glimpse.
------------------------------------------------------------------------------------------------------------------------
+
+
+***
+
 
 **About Me **
 Original text in English:
@@ -112,7 +116,9 @@ Rule 6: ONLINE PIANO LESSONS ARE NOT NEW
 I've been teaching online for years. It is not new, and it is not difficult: I can be brief about this. But if you didn't know this, reading about the different lessons I provide is a small effort: read all about it by visiting my Products page.
 
 
---------------
+
+***
+
 **Products**
 TITLE: What I Offer
 Whether you are a beginner or an experienced piano artist, I personalize my lessons to your wants and needs. 
@@ -123,6 +129,8 @@ Adults
 Online
 Offline
 
---------------
+
+***
+
 **Gallery & Events**
 * Show pictures of events (of all ages and both female/male)
